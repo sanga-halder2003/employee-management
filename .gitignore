@@ -1,2 +1,14 @@
 target/
+*.class
+
+# Eclipse files
+.classpath
+.project
 .settings/
+
+# IntelliJ files
+.idea/
+*.iml
+
+# VS Code
+.vscode/
